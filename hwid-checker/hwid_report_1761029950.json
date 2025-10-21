@@ -1,0 +1,17 @@
+{
+  "timestamp": "2025-10-21 06:59:10",
+  "hardware_id": "747C8B9B669EB041",
+  "system_info": {
+    "cpu_id": "CPU-5DDA6641",
+    "motherboard_serial": "MB-213058D2",
+    "mac_address": "82:2B:38:3D:BC:D0",
+    "disk_serial": "DSK-213058D2"
+  },
+  "platform": {
+    "system": "Linux",
+    "release": "6.1.147",
+    "version": "#1 SMP PREEMPT_DYNAMIC Tue Aug  5 21:01:56 UTC 2025",
+    "machine": "x86_64",
+    "processor": "x86_64"
+  }
+}
