@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Territory Conquest - Country Flag Game</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Header -->
+        <header class="game-header">
+            <h1>🌍 Territory Conquest</h1>
+            <div class="player-stats">
+                <div class="stat">
+                    <span class="stat-label">Coins:</span>
+                    <span id="coin-count" class="stat-value">1000</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Balls:</span>
+                    <span id="ball-count" class="stat-value">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Territory:</span>
+                    <span id="territory-count" class="stat-value">0%</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Game Map -->
+        <div class="game-map-container">
+            <div id="world-map" class="world-map">
+                <!-- Countries will be dynamically generated here -->
+            </div>
+        </div>
+
+        <!-- Control Panel -->
+        <div class="control-panel">
+            <div class="coin-input-section">
+                <h3>Send Coins</h3>
+                <div class="input-group">
+                    <input type="number" id="coin-input" placeholder="Amount" min="1" max="1000">
+                    <button id="send-coins-btn" class="btn btn-primary">Send Coins</button>
+                </div>
+                <div class="coin-info">
+                    <p>1 coin = 1 ball</p>
+                    <p>More balls = more territory!</p>
+                </div>
+            </div>
+
+            <div class="game-info">
+                <h3>Game Status</h3>
+                <div id="game-status">
+                    <p>Round: <span id="round-number">1</span></p>
+                    <p>Time Left: <span id="time-left">60s</span></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Leaderboard -->
+        <div class="leaderboard">
+            <h3>🏆 Leaderboard</h3>
+            <div id="leaderboard-list">
+                <!-- Leaderboard entries will be generated here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
